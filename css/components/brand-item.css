@@ -1,0 +1,17 @@
+.brands{
+    margin: 40px 0;
+}
+.brand-list{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #dee0ea;
+    padding: 30px 5px;
+    flex-wrap: wrap;
+}
+.brand-item{
+    opacity: 0.4;
+    transition: .2s ease opacity;
+}
+.brand-item:hover{
+    opacity: 1;
+}

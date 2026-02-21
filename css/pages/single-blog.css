@@ -1,0 +1,47 @@
+.single-blog {
+  margin-top: 40px;
+}
+figure img {
+  width: 100%;
+  object-fit: cover;
+}
+.blog-wrapper .blog-meta {
+  display: flex;
+  font-size: 12px;
+  column-gap: 10px;
+  margin: 20px 0;
+}
+.blog-date {
+  display: flex;
+  column-gap: 10px;
+  align-items: center;
+}
+.blog-date::before,
+.blog-date::after {
+  content: "";
+  width: 15px;
+  height: 1px;
+  background-color: #e51414;
+}
+.blog-tags a{
+    font-weight: 600;
+}
+.blog-title{
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.blog-content{
+    margin-bottom: 20px;
+}
+.blog-content p{
+    font-size: 14px;
+    line-height: 1.5;
+    color: #75767c;
+    margin-bottom: 10px;
+}
+.blog-content blockquote{
+    padding: 20px 30px 12px 50px;
+    border-left: 4px solid #dee0ea;
+    margin: 20px 0;
+}

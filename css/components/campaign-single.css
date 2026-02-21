@@ -1,0 +1,32 @@
+.campaign-single{
+    background-image: url(../../images/single-campaign.png);
+    background-attachment: fixed;
+    padding: 140px 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.campaign-wrapper{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.campaign-wrapper h2{
+    font-size: 25px;
+}
+.campaign-wrapper strong{
+    font-size: 55px;
+    font-weight: 600;
+    margin: 20px 0;
+}
+.campaign-wrapper span{
+    display: inline-block;
+    width: 50px;
+    height: 5px;
+    background-color: white;
+}
+.campaign-wrapper > a{
+    margin-top: 60px;
+}
